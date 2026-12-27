@@ -1,0 +1,6 @@
+{
+  "name": "ServeEase",
+  "description": "Local service booking platform connecting customers with verified electricians, plumbers, cleaners, and appliance technicians through fixed appointment slots, lifecycle tracking, and role-based dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
